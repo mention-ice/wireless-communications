@@ -5,7 +5,7 @@ PAGE = {
  "draft": True,
  "summary": [
   r"A signal of bandwidth \(W\) has \(W\) complex degrees of freedom per second. Sampled at this rate, the band-limited Gaussian channel becomes \(y[i] = x[i] + \tilde z[i]\), with a signal energy \(P/W\) and a noise energy \(N_0\) per sample: \(\SNR = \frac{P}{N_0W}\).",
-  r"The capacity \(C = \sup_{p(x)} I(X;Y)\) is the largest rate, in bits per channel use, at which communication is reliable. Counted in bits/s/Hz, it is the spectral efficiency. Since turbo codes (1993), LDPC and polar codes, practical codes come within a fraction of a dB of it: capacity is a design target.",
+  r"The capacity \(C = \max_{p(x)} I(X;Y)\) is the largest rate, in bits per channel use, at which communication is reliable. Counted in bits/s/Hz, it is the spectral efficiency. Since turbo codes (1993), LDPC and polar codes, practical codes come within a fraction of a dB of it: capacity is a design target.",
   r"AWGN channel: \(C_{\mathrm{awgn}} = \log(1+\SNR)\) bits/s/Hz, that is \(C = W\log\bigl(1+\frac{P}{N_0W}\bigr)\) bits per second.",
   r"Low SNR, power-limited: \(C\approx\frac{P}{N_0}\log e\), set by the power and insensitive to the bandwidth. Voyager 1, one light-day away, receives \(P/N_0\approx 1.2\) kHz and can never exceed 1.8 kbit/s; any link needs \(E_b/N_0 > \ln 2\), that is \(-1.59\) dB.",
   r"High SNR, bandwidth-limited: \(C\approx W\log\frac{P}{N_0W}\), linear in the bandwidth and logarithmic in the power: 3 dB buy one more bit per channel use. This is why Wi-Fi 7 doubled its band to 320 MHz.",
