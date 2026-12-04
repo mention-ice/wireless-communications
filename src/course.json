@@ -7,8 +7,8 @@
   "lecturer_url": "https://l2s.centralesupelec.fr/u/yang-sheng/",
   "email": "sheng.yang@centralesupelec.fr",
   "copyright": "© 2026 Sheng Yang. All rights reserved.",
-  "visits_site": null,
-  "notes_released": [],
+  "visits_site": "wireless",
+  "notes_released": ["lecture-1", "lecture-2"],
   "parts": {
     "limits": {
       "name": "Capacity and fading",

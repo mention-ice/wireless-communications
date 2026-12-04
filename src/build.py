@@ -12,12 +12,12 @@ Inputs, all in src/:
                      (and, for TPs, links). "notes_html" names the web version of the notes,
                      content/<id>-notes.html, made from the LaTeX source by tools/notes2html.py;
                      its figures are in figures/. "draft": True shows with a bar the text of the
-                     notes that is not on the slides, while the lecturer reviews it.
+                     notes that is not on the slides.
                      "notes_released" (in course.json) lists the lectures whose notes are public.
                      The notes of the other lectures (content/lecture-N-notes.html,
                      files/lecture-N-notes.pdf and the figures only they use) are left out of
                      docs/, and .gitignore keeps them out of the repository: to release Lecture N,
-                     add "lecture-N" to the list, `git add -f` those files, build and push.
+                     add "lecture-N" to the list, un-ignore those files in .gitignore, build and push.
                      docs/ gets only the files and figures that its pages link to.
   assets/widgets/    the interactive illustrations of the notes and of the exercises: <name>.js and
                      <name>.css draw into every <div class="widget" data-widget="<name>">.
@@ -422,8 +422,8 @@ def build_session(C, s, prev, nxt):
         elif P.get("contents"):
             o += '  <h3 class="minor">Contents</h3><ol class="outline">' + "".join(f'<li class="o-l1"><span class="o-num">{n}</span> {t}</li>' for n, t in P["contents"]) + "</ol>\n"
         if notes and P.get("draft"):
-            o += ('  <p class="draft-note"><b>Draft for review.</b> The text marked with <span class="added-key">an orange bar</span> '
-                  'is not on the slides: derivations, proofs and worked solutions written for these notes.</p>\n')
+            o += ('  <p class="draft-note"><b>Beyond the slides.</b> The text marked with <span class="added-key">an orange bar</span> '
+                  'is not on the slides: derivations, proofs, worked solutions and further explanations written for these notes.</p>\n')
         if notes:
             o += f'  <div class="cnotes{" show-added" if P.get("draft") else ""}">' + notes + "</div>\n"
         o += "</section>\n"
