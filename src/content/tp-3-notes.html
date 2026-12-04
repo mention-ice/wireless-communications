@@ -1,0 +1,15 @@
+<!-- TP3: written by hand (not generated). Keep it in step with files/Lab4_linear_receivers.ipynb. -->
+<p>Lecture&nbsp;4 made four claims: maximum likelihood is the reference but its cost grows like \(M^{n}\); zero-forcing and MMSE are cheap but lose diversity; MMSE beats zero-forcing at low SNR and joins it at high SNR; successive interference cancellation gains when the order is right, and suffers from error propagation. In this TP you measure all four, on the channel of V-BLAST and then on the Golden code.</p>
+<h3 class="cn-h cn-l1" id="cn-before">Before the session</h3>
+<ul>
+<li>Re-read Sections&nbsp;4.2 (sphere decoding), 4.3 (zero-forcing and MMSE) and 4.4 (successive interference cancellation) of the Lecture&nbsp;4 notes.</li>
+<li>Bring your laptop, and check that the first cells of the notebook run on it.</li>
+</ul>
+<h3 class="cn-h cn-l1" id="cn-run">During the session</h3>
+<ul>
+<li>Write the two filters first, with the formulas of Lecture&nbsp;4: the pseudo-inverse for zero-forcing, and \((\mH^\H\mH+\sigma^2\Id)^{-1}\mH^\H\) for MMSE (the symbols have unit energy). Then complete the detector and the simulation.</li>
+<li>Run with few trials first. The sphere decoder is slow for \(n = 8\) or 64-QAM; it stops after a maximum number of nodes and returns the Babai point, so it is no longer exactly maximum likelihood: look at its timeout rate before you trust its curve.</li>
+<li>Read the slopes of the block error rates at high SNR. With \(n\times n\) channels, Lecture&nbsp;4 predicts a diversity of 1 for zero-forcing and of \(n\) for maximum likelihood. Do your curves agree, and where do MMSE and the SIC receivers stand?</li>
+</ul>
+<h3 class="cn-h cn-l1" id="cn-report">What to hand in</h3>
+<p>The notebook, completed and run, with its figures, your answers to Q1 and Q2 and the task T1, uploaded on Edunao by <b>Friday 15 January 2027</b>. If you do the optional Part&nbsp;2, add Q3, Q4 and T2. Explain each figure in a few sentences: which receiver wins where, and why.</p>

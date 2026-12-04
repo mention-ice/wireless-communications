@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+preview/
+# Lecture notes stay out of this public repository until the lecturer releases them
+# (course.json "notes_released"); to release Lecture N, add it to that list and
+# `git add -f` its notes HTML, notes PDF and figures (see src/build.py).
+src/content/lecture-*-notes.html
+src/files/lecture-*-notes.pdf
+src/figures/lecture-*
+# used by the TP1 page, which is public at the start of TP1
+!src/figures/lecture-2-room-fading.svg

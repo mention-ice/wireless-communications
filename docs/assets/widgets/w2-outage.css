@@ -1,0 +1,18 @@
+/* Lecture 2: outage probability against the SNR for 1 to 4 receive antennas (w2-outage.js).
+   The four curves differ by their colour and by their dashes. */
+.cw .grid { stroke: var(--rule); stroke-width: 1; fill: none; }
+.cw .ou-curve { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: butt; }
+.cw .ou-s1 { stroke: var(--signal); }
+.cw .ou-s2 { stroke: var(--noise); stroke-dasharray: 7 3; }
+.cw .ou-s3 { stroke: var(--ok); stroke-dasharray: 2 3; }
+.cw .ou-s4 { stroke: var(--ink); stroke-dasharray: 10 3 2 3; }
+.cw .ou-dot { stroke: var(--band); stroke-width: 1.5; }
+.cw .ou-f1 { fill: var(--signal); } .cw .ou-f2 { fill: var(--noise); } .cw .ou-f3 { fill: var(--ok); } .cw .ou-f4 { fill: var(--ink); }
+.cw text.ou-t1 { fill: var(--signal); } .cw text.ou-t2 { fill: var(--noise); } .cw text.ou-t3 { fill: var(--ok); } .cw text.ou-t4 { fill: var(--ink); }
+.cw .ou-target { stroke: var(--ink-3); stroke-width: 1; stroke-dasharray: 3 3; fill: none; }
+.cw text.ou-target-t { fill: var(--ink-2); stroke: none; }
+.cw .ou-chip { display: inline-block; width: 0.7em; height: 0.7em; border-radius: 50%; margin-right: 0.4em; vertical-align: baseline; }
+.cw .ou-b1 { background: var(--signal); } .cw .ou-b2 { background: var(--noise); } .cw .ou-b3 { background: var(--ok); } .cw .ou-b4 { background: var(--ink); }
+/* The narrow drawing is made at one unit per pixel: its labels keep the sizes of the wide one. */
+[data-widget="w2-outage"] .cw .tick { font-size: 11px; }
+[data-widget="w2-outage"] .cw .lbl { font-size: 12px; }

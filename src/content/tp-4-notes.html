@@ -1,0 +1,18 @@
+<!-- TP4: written by hand (not generated). Keep it in step with files/TP4_multiuser_massive_mimo.ipynb. -->
+<p>Lecture&nbsp;5 compared three ways for several users to share the uplink: taking turns (TDMA), sending together and separating the users with zero-forcing, and the capacity of the multiple-access channel, reached with successive interference cancellation. Lecture&nbsp;6 added many antennas: the channel hardens, simple linear combining becomes nearly optimal, and the pilots become the limit. In this TP you check these claims in simulation, and then on the recordings that the whole class made in TP1.</p>
+<h3 class="cn-h cn-l1" id="cn-before">Before the session</h3>
+<ul>
+<li>Re-read Section&nbsp;5.3 (the uplink capacity region) of the Lecture&nbsp;5 notes, and Sections&nbsp;6.1 to 6.3 (many antennas, linear processing, pilots and pilot contamination) of the Lecture&nbsp;6 notes.</li>
+<li>Download the recordings of the class from Edunao (one ZIP file) and unzip it in the folder of the notebook. Bring your laptop, and check that the first cells of the notebook run on it.</li>
+</ul>
+<h3 class="cn-h cn-l1" id="cn-run">During the session</h3>
+<ul>
+<li><b>Part&nbsp;1.</b> Write the TDMA rates first: with uniform TDMA, each user transmits alone during a fraction \(1/K\) of the time, with power \(KP\), so that its average power stays \(P\). Run with a small <code>N_MC</code> to check your code, then with the full value.</li>
+<li><b>Part&nbsp;2.</b> Every cell runs in less than a minute. Read the curves against Lecture&nbsp;6: why the per-user rate falls with \(K\) and grows with \(M\), where zero-forcing leaves maximum ratio behind, and what the pilots cost, in overhead and in contamination.</li>
+<li><b>Part&nbsp;3.</b> One seat sees Rayleigh fading over frequency, as you found in TP1. Average the gains of \(N\) seats: if the seats fade independently, the average follows a Gamma law whose spread falls like \(1/\sqrt N\). Compare the class with this law, in spread and in fading margin.</li>
+</ul>
+<h3 class="cn-h cn-l1" id="cn-class">The recordings of the class</h3>
+<p>Part&nbsp;3 uses sounding&nbsp;1 of every seat, the files <code>room_r&lt;row&gt;s&lt;seat&gt;_1.wav</code> that you uploaded with TP1, all gathered in one ZIP file on Edunao. All the soundings were made with the same loudspeaker at the same place, so the microphones of the class form one receive array, one microphone per seat, spread over the room. The phones did not record together, so only the gains of the files can be combined, not their phases: that is enough for channel hardening.</p>
+<p>If the recordings of the class are missing, use the synthetic class of the ZIP file above: 30 seats in 5 rows of 6, <code>room_synthetic_r&lt;row&gt;s&lt;seat&gt;_1.wav</code>, computed with the room model of TP1 (a classroom of 9&nbsp;×&nbsp;7&nbsp;×&nbsp;3&nbsp;m with a reverberation time of 0.8&nbsp;s), not measured. The notebook takes the recordings of the class when it finds them, and the synthetic class otherwise. Say in your report which files you used.</p>
+<h3 class="cn-h cn-l1" id="cn-report">What to hand in</h3>
+<p>The notebook, completed and run, with its figures and your answers to Q1 to Q7, uploaded on Edunao by <b>Monday 18 January 2027</b>. The bonus (B1 to B3) is optional. Explain each figure in a few sentences: what it shows, and whether it agrees with the lectures.</p>

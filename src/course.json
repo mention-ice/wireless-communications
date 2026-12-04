@@ -1,0 +1,178 @@
+{
+  "title": "Wireless Communications",
+  "year": "2026–2027",
+  "school": "CentraleSupélec",
+  "level": "3rd year, mention ICE",
+  "lecturer": "Sheng Yang",
+  "lecturer_url": "https://l2s.centralesupelec.fr/u/yang-sheng/",
+  "email": "sheng.yang@centralesupelec.fr",
+  "copyright": "© 2026 Sheng Yang. All rights reserved.",
+  "visits_site": null,
+  "notes_released": [],
+  "parts": {
+    "limits": {
+      "name": "Capacity and fading",
+      "question": "How fast can a wireless link carry data, and what does fading do to it?"
+    },
+    "mimo": {
+      "name": "MIMO transmission and reception",
+      "question": "How do several antennas send more streams, or the same stream more reliably, and how does the receiver separate them?"
+    },
+    "multiuser": {
+      "name": "Multi-user and massive MIMO",
+      "question": "How do several users share the antennas of a base station?"
+    }
+  },
+  "sessions_note": "6 lectures and 4 labs of 1 h 30, in teaching order. The page of a lecture goes online at the end of its session, the page of a lab at its start.",
+  "how": [
+    {
+      "title": "Lectures",
+      "text": "Six lectures of 1 h 30, taught with slides. The page of each lecture has a summary, a quiz and exercises with their solutions. The notes written from the slides are added to it when they are ready."
+    },
+    {
+      "title": "TP (labs)",
+      "text": "Four labs of 1 h 30 in Python notebooks, on simulated channels and on channels measured in the room. Attendance is mandatory. A report is handed in after each lab."
+    },
+    {
+      "title": "Exercises",
+      "text": "There is no tutorial session. The exercises of the lecture pages, with their solutions, and the problem solved in Lecture 6 prepare for the exam."
+    }
+  ],
+  "evaluation": "Lab reports 30 %, written exam 70 % (1 h 30, Tuesday 2 February 2027). Attendance at the labs is mandatory: the report of a lab is accepted only from those who attended it.",
+  "prerequisites": "Linear algebra and optimization. Entropy, mutual information and capacity. The sampling theorem, signal detection, constellations and modulation.",
+  "related": [
+    {
+      "name": "Communication Theory",
+      "url": "https://mention-ice.github.io/communication-theory/",
+      "note": "The 2nd-year course by the same lecturer: channel coding, signals and receivers, source coding. It is where the sampling theorem, detection and modulation used here are taught."
+    },
+    {
+      "name": "Elements of Information Theory",
+      "url": "https://mention-ice.github.io/information-theory/",
+      "note": "The graduate course (M2) by the same lecturer. It is where the capacity formulas stated in this course are proved."
+    },
+    {
+      "name": "Bit2Noisy",
+      "url": "https://mention-ice.github.io/Bit2Noisy/",
+      "note": "The acoustic modem used in the lectures and in TP1, whose recordings of the room come back in TP4: it sends data through the air of the room, from a loudspeaker to the microphones of your phones and laptops."
+    }
+  ],
+  "references": [
+    "D. Tse and P. Viswanath, “Fundamentals of Wireless Communication”, Cambridge University Press, 2005",
+    "T. M. Cover and J. A. Thomas, “Elements of Information Theory”, Wiley, 2nd edition, 2006",
+    "A. El Gamal and Y.-H. Kim, “Network Information Theory”, Cambridge University Press, 2011",
+    "T. Kailath, A. H. Sayed and B. Hassibi, “Linear Estimation”, Prentice Hall, 2000"
+  ],
+  "sessions": [
+    {
+      "id": "lecture-1",
+      "kind": "lecture",
+      "label": "Lecture 1",
+      "part": "limits",
+      "title": "Capacity and degrees of freedom",
+      "date": "Friday 4 December 2026, 13:45",
+      "online": true,
+      "content": "content/lecture-1.py",
+      "opens_at": "2026-12-04T15:15:00+01:00"
+    },
+    {
+      "id": "lecture-2",
+      "kind": "lecture",
+      "label": "Lecture 2",
+      "part": "limits",
+      "title": "Fading, outage and multiple antennas",
+      "date": "Friday 4 December 2026, 15:30",
+      "online": true,
+      "content": "content/lecture-2.py",
+      "opens_at": "2026-12-04T17:00:00+01:00"
+    },
+    {
+      "id": "tp-1",
+      "kind": "tp",
+      "label": "TP1",
+      "part": "limits",
+      "title": "Capacity and outage, simulated and measured",
+      "date": "Monday 7 December 2026, 8:15",
+      "online": true,
+      "content": "content/tp-1.py",
+      "opens_at": "2026-12-07T08:15:00+01:00"
+    },
+    {
+      "id": "lecture-3",
+      "kind": "lecture",
+      "label": "Lecture 3",
+      "part": "mimo",
+      "title": "Space-time transmission: multiplexing and diversity",
+      "date": "Monday 7 December 2026, 10:00",
+      "online": true,
+      "content": "content/lecture-3.py",
+      "opens_at": "2026-12-07T11:30:00+01:00"
+    },
+    {
+      "id": "lecture-4",
+      "kind": "lecture",
+      "label": "Lecture 4",
+      "part": "mimo",
+      "title": "MIMO receivers",
+      "date": "Friday 18 December 2026, 8:15",
+      "online": true,
+      "content": "content/lecture-4.py",
+      "opens_at": "2026-12-18T09:45:00+01:00"
+    },
+    {
+      "id": "tp-2",
+      "kind": "tp",
+      "label": "TP2",
+      "part": "mimo",
+      "title": "Space-time schemes at equal spectral efficiency",
+      "date": "Friday 18 December 2026, 10:00",
+      "online": true,
+      "content": "content/tp-2.py",
+      "opens_at": "2026-12-18T10:00:00+01:00"
+    },
+    {
+      "id": "lecture-5",
+      "kind": "lecture",
+      "label": "Lecture 5",
+      "part": "multiuser",
+      "title": "Multi-user communication: uplink and downlink",
+      "date": "Friday 8 January 2027, 8:15",
+      "online": true,
+      "content": "content/lecture-5.py",
+      "opens_at": "2027-01-08T09:45:00+01:00"
+    },
+    {
+      "id": "tp-3",
+      "kind": "tp",
+      "label": "TP3",
+      "part": "mimo",
+      "title": "Linear receivers against maximum likelihood",
+      "date": "Friday 8 January 2027, 10:00",
+      "online": true,
+      "content": "content/tp-3.py",
+      "opens_at": "2027-01-08T10:00:00+01:00"
+    },
+    {
+      "id": "lecture-6",
+      "kind": "lecture",
+      "label": "Lecture 6",
+      "part": "multiuser",
+      "title": "Massive MIMO, and a worked problem",
+      "date": "Monday 11 January 2027, 8:15",
+      "online": true,
+      "content": "content/lecture-6.py",
+      "opens_at": "2027-01-11T09:45:00+01:00"
+    },
+    {
+      "id": "tp-4",
+      "kind": "tp",
+      "label": "TP4",
+      "part": "multiuser",
+      "title": "Multi-user uplink and massive MIMO",
+      "date": "Monday 11 January 2027, 10:00",
+      "online": true,
+      "content": "content/tp-4.py",
+      "opens_at": "2027-01-11T10:00:00+01:00"
+    }
+  ]
+}

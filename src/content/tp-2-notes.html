@@ -1,0 +1,15 @@
+<!-- TP2: written by hand (not generated). Keep it in step with files/Lab2_space_time_multiplexing.ipynb. -->
+<p>Lecture&nbsp;3 compared V-BLAST and the Alamouti code: at 8 bits per channel use V-BLAST beats the Alamouti code, at 2 bits per channel use the Alamouti code wins, and the curves cross because the two schemes do not have the same diversity. In this TP you build that comparison yourself, for six schemes, with and without channel state information at the transmitter (CSIT), at 4 and at 8 bits per channel use. Each packet carries 80 bits, and the Rayleigh channel is drawn anew for every codeword, so the curves show the diversity of each scheme.</p>
+<h3 class="cn-h cn-l1" id="cn-before">Before the session</h3>
+<ul>
+<li>Re-read Section&nbsp;3.2 (symbol rate and spectral efficiency) and Section&nbsp;3.4 (the Alamouti code) of the Lecture&nbsp;3 notes, and the SVD of the MIMO channel in Section&nbsp;2.5 of the Lecture&nbsp;2 notes: with CSIT, the channel becomes two parallel subchannels with the power gains \(\lambda_1\ge\lambda_2\).</li>
+<li>Check that the notebook opens and that its first code cells run: the QAM modulator prints a sanity check.</li>
+</ul>
+<h3 class="cn-h cn-l1" id="cn-run">During the session</h3>
+<ul>
+<li>The first questions (Parts 1 and 4) ask for the symbol rate of each scheme, and the constellation that gives the target spectral efficiency. Do them first: the rest of the notebook depends on them.</li>
+<li>The ML decoders are exhaustive searches written in Python: 16 candidates per channel use for spatial multiplexing with QPSK, 256 per codeword for the Golden code with QPSK, and 256 per channel use for spatial multiplexing with 16-QAM in Part&nbsp;8. They are slow. Debug with a few packets (<code>n_packets=20</code>), then run the full experiments, which take a few minutes each.</li>
+<li>The plots have a logarithmic error axis: read the slopes at high SNR, which are the diversity gains of Lecture&nbsp;3, and compare them with what the rank criterion predicts for each scheme.</li>
+</ul>
+<h3 class="cn-h cn-l1" id="cn-report">What to hand in</h3>
+<p>The notebook, completed and run, with its figures and your answers to the questions, uploaded on Edunao by <b>Monday 4 January 2027</b>. Explain your curves in a few sentences each: which scheme wins where, and why (power gain, multiplexing gain, diversity gain, CSIT).</p>
