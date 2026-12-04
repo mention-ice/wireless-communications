@@ -92,7 +92,7 @@ because \(\ln(1+x)\ge\frac{x}{1+x}\) for \(x\ge 0\). So \(C\) increases with \(W
    "solution": r"""<ol class="tex-list enum-lower-alpha enum-paren">
 <li>In free space the received power falls as \(1/d^2\): \(20\log_{10}\frac{31}{25.9} = 1.6\) dB.</li>
 <li>\(E_b/N_0 = \frac{P}{N_0R}\) is fixed, so the rate is proportional to the power: \(R = 160\times\bigl(\frac{25.9}{31}\bigr)^2\approx 112\) bit/s.</li>
-<li>No. The link works at very low SNR, where \(C\approx\frac{P}{N_0}\log e\) does not depend on the band: here at most \(1.8\times 0.70 = 1.25\) kbit/s, whatever \(W\). Only more received power helps: a larger antenna on Earth, or several antennas combined.</li>
+<li>Hardly. The link is power-limited: whatever the band, \(R < C < \frac{P}{N_0}\log e\), here \(1.8\times 0.70 = 1.25\) kbit/s. Today it sends 160 bit/s in about 320 Hz, that is 0.5 bit/s/Hz, where the Shannon limit is \(E_b/N_0 > -0.82\) dB; an unlimited band only lowers it to \(-1.59\) dB, less than 1 dB against the 1.6 dB lost. Only more received power helps: a larger antenna on Earth, or several antennas combined.</li>
 </ol>"""},
   {"title": "Power or degrees of freedom?",
    "body": r"""<p>A transmitter has a signal-to-noise ratio \(\SNR = \frac{P}{N_0W}\). It can either</p>
