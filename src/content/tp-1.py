@@ -7,7 +7,7 @@
 PAGE = {
  "summary_title": "How the session runs",
  "summary": [
-  r"First 20 minutes, all together (Part 0 of the notebook): the teacher sounds the room three times with Bit2Noisy, and you record each sounding with your laptop or your phone, as explained below. Then you look at the fading at your own seat and you listen to it: bring earphones.",
+  r"First 20 minutes, all together (Part 0 of the notebook): the teacher sounds the room three times with Bit2Noisy, and you record each sounding with your laptop or your phone, as explained below. Then you look at the fading at your own seat and you listen to it.",
   r"Then Parts 1 and 2 of the notebook: the capacity of MIMO channels, waterfilling, the outage probability and the diversity gain, by simulation.",
   r"Part 3, the classroom as a fading channel, comes back to your three recordings: how fast you can signal in this room, its Rayleigh fading, its outage and the diversity of two microphones. Start it in class if you have time, and finish it at home.",
   r"Fill in the missing code (marked <code>?????</code>) and answer the questions in the notebook. Upload it with your three WAV files on Edunao within one week, by Monday 14 December 2026.",
