@@ -43,7 +43,7 @@ PAGE = {
    "opts": ["1", r"\(\nt\)", r"\(\nt/2\)", r"\(\nt^2\)"], "key": "A"},
   {"q": r"Why does V-BLAST not fulfil the rank criterion?",
    "opts": ["Its symbol rate is too high to be decoded.", r"A codeword is a column, so a codeword difference has rank 1, not \(\nt\).", "It needs CSIT.", "Its codewords are scaled unitary matrices."], "key": "B"},
-  {"q": r"At 2 bits per channel use on a \(2\times2\) channel, the Alamouti code with QPSK beats V-BLAST with BPSK at high SNR. Why?",
+  {"q": r"At 4 bits per channel use on a \(2\times2\) channel, the Alamouti code with 16-QAM beats V-BLAST with QPSK at high SNR. Why?",
    "opts": ["It uses a smaller constellation.", "Its multiplexing gain is larger.", "It uses CSIT.", "Its diversity is 4 and the one of V-BLAST is 2: its error probability falls twice as fast with the SNR."], "key": "D"},
   {"q": r"Which of these standards has no transmit diversity scheme, and relies on precoding instead?",
    "opts": ["LTE", "5G NR", "Wi-Fi since 802.11n", "None: they all use the Alamouti code."], "key": "B"},
@@ -59,7 +59,7 @@ PAGE = {
    "solution": r"""<ol class="tex-list enum-lower-alpha enum-paren">
 <li>V-BLAST sends 4 symbols per channel use: \(12/4 = 3\) bits per symbol, a constellation of 8 points (8-PSK, for example).</li>
 <li>The orthogonal code sends \(\frac34\) symbol per channel use: \(12/\frac34 = 16\) bits per symbol, that is 65536-QAM. The repetition code sends \(\frac14\) symbol: 48 bits per symbol, which no radio can do.</li>
-<li>The orthogonal code needs 13 more bits per symbol than V-BLAST, about 39 dB more SNR: V-BLAST wins by far at any useful SNR. But V-BLAST has the diversity \(\nr = 4\), while the orthogonal code fulfils the rank criterion and has the diversity \(\nt\nr = 16\). Its error probability falls like \(\SNR^{-16}\) instead of \(\SNR^{-4}\), so the curves cross, at an SNR far beyond anything practical. At a high spectral efficiency, the multiplexing gain matters most; at a low one, the diversity gain does, as in the comparison at 2 bits per channel use.</li>
+<li>The orthogonal code needs 13 more bits per symbol than V-BLAST, about 39 dB more SNR: V-BLAST wins by far at any useful SNR. But V-BLAST has the diversity \(\nr = 4\), while the orthogonal code fulfils the rank criterion and has the diversity \(\nt\nr = 16\). Its error probability falls like \(\SNR^{-16}\) instead of \(\SNR^{-4}\), so the curves cross, at an SNR far beyond anything practical. At a high spectral efficiency, the multiplexing gain matters most; at a low one, the diversity gain does, as in the comparison at 4 bits per channel use.</li>
 </ol>"""},
   {"title": "Alamouti with two receive antennas",
    "body": r"""<p>The Alamouti code is sent through a \(2\times2\) channel with the gains \(h_{kl}\) (from transmit antenna \(l\) to receive antenna \(k\)) and i.i.d. noise \(\CN{0}{\sigma^2}\). Each symbol has the energy \(P/2\).</p>
