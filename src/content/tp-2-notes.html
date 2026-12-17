@@ -1,5 +1,8 @@
 <!-- TP2: written by hand (not generated). Keep it in step with files/Lab2_space_time_multiplexing.ipynb. -->
 <p>Lecture&nbsp;3 compared V-BLAST and the Alamouti code: at 8 bits per channel use V-BLAST beats the Alamouti code, at 4 bits per channel use the Alamouti code wins above 17&nbsp;dB, and the curves cross because the two schemes do not have the same diversity. In this TP you build that comparison yourself, at the same 4 and 8 bits per channel use, for six schemes, with and without channel state information at the transmitter (CSIT). Each packet carries 80 bits, and the Rayleigh channel is drawn anew for every codeword, so the curves show the diversity of each scheme.</p>
+<h3 class="cn-h cn-l1" id="cn-motion">The schemes in motion</h3>
+<p>Without CSIT, a transmission scheme is a rule that fills the codeword \(\mathbf{X}\): who sends what, and when. Watch the four schemes of this TP, and the first idea of Lecture&nbsp;3, where both antennas send the same symbol at once. Press Play, change the scheme, and follow a symbol to the receiver.</p>
+<div class="widget" data-widget="w3-spacetime" data-args=""><noscript><p class="hint">Turn on JavaScript to see this illustration.</p></noscript></div>
 <h3 class="cn-h cn-l1" id="cn-before">Before the session</h3>
 <ul>
 <li>Re-read the SVD of the MIMO channel in Section&nbsp;2.5 of the Lecture&nbsp;2 notes: with CSIT, the channel becomes two parallel subchannels with the power gains \(\lambda_1\ge\lambda_2\). Lecture&nbsp;3, just before the TP, gives the rest: Section&nbsp;3.2 (symbol rate and spectral efficiency) and Section&nbsp;3.4 (the Alamouti code) of its notes.</li>

@@ -1,0 +1,85 @@
+/* Lecture 3 and TP2: a space-time codeword in motion (w3-spacetime.js).
+   The four symbols differ by their colour and by their index, which is written on every token. */
+[data-widget="w3-spacetime"] { --st-1: var(--signal); --st-2: var(--noise); --st-3: var(--ok); --st-4: #2c5f9e; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) [data-widget="w3-spacetime"] { --st-4: #86b6f0; }
+}
+:root[data-theme="dark"] [data-widget="w3-spacetime"] { --st-4: #86b6f0; }
+
+.st .st-play { min-width: 5.2rem; }
+
+/* follow a symbol */
+.st-follow { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.5rem; margin-bottom: 0.8rem; }
+.st-follow-l { font: 400 0.75rem/1.2 var(--mono); color: var(--ink-3); margin-right: 0.2rem; }
+.st-chip { font: 400 0.95rem/1 var(--serif); padding: 0.28rem 0.7rem 0.34rem; border-radius: 999px; border: 1.5px solid currentColor; background: var(--sheet); cursor: pointer; }
+.st-chip sub { font-size: 0.72em; }
+.st-chip:focus-visible { outline: 2px solid var(--signal); outline-offset: 2px; }
+.st-b1 { color: var(--st-1); } .st-b2 { color: var(--st-2); } .st-b3 { color: var(--st-3); } .st-b4 { color: var(--st-4); }
+.st-chip[aria-pressed="true"] { color: var(--on-accent); }
+.st-b1[aria-pressed="true"] { background: var(--st-1); border-color: var(--st-1); }
+.st-b2[aria-pressed="true"] { background: var(--st-2); border-color: var(--st-2); }
+.st-b3[aria-pressed="true"] { background: var(--st-3); border-color: var(--st-3); }
+.st-b4[aria-pressed="true"] { background: var(--st-4); border-color: var(--st-4); }
+
+/* the stage: X and the scene side by side, Y below; everything stacked when the box is narrow */
+.st-stage { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.2rem 0.4rem; align-items: start; }
+.st-yp { grid-column: 1 / -1; margin-top: 0.5rem; }
+.st-narrow .st-stage { grid-template-columns: minmax(0, 1fr); }
+.st-narrow .st-scene { margin: 0.3rem 0 0; }
+.st-panel { min-width: 0; }
+.st-cap { margin: 0.3rem 0 0; font: 400 0.72rem/1.35 var(--mono); color: var(--ink-3); }
+.st-cap b { color: var(--ink-2); font-weight: 700; }
+.st-xp .st-cap { max-width: 15rem; }
+
+/* the two matrices. In the wide layout the head of X is 26 px high and its rows 84 px: the antennas of the scene sit at their middles. */
+.st-grid { display: grid; gap: 0; font-size: 0.95rem; }
+.st-x { grid-template-columns: auto repeat(2, minmax(4.6rem, auto)); grid-template-rows: 26px 84px 84px; }
+.st-x .st-cell { align-self: center; min-height: 48px; }
+.st-narrow .st-x { grid-template-rows: 26px 54px 54px; justify-content: start; }
+.st-y { grid-template-columns: auto repeat(2, minmax(0, 1fr)); grid-template-rows: 26px; grid-auto-rows: minmax(52px, auto); }
+.st-hd, .st-rh { font: 400 0.72rem/1.2 var(--mono); color: var(--ink-3); display: flex; align-items: center; justify-content: center; }
+.st-rh { justify-content: flex-start; padding-right: 0.6rem; white-space: nowrap; }
+.st-cell { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; padding: 0.25rem 0.55rem; margin: 2px; border: 1px solid var(--rule-strong); border-radius: 6px; background: var(--sheet); font-family: var(--serif); color: var(--ink); text-align: center; line-height: 1.35; transition: background-color 0.25s, border-color 0.25s, opacity 0.25s; }
+.st-cell sub, .st-cell sup, .st-read sub, .st-read sup { font-size: 0.7em; line-height: 0; }
+.st-cell.is-now { border-color: var(--signal); background: var(--signal-soft); }
+.st-cell.is-dim { opacity: 0.35; }
+.st-zero { color: var(--ink-3); }
+.st-bar { text-decoration: overline; }
+.st-s { white-space: nowrap; }
+.st-c1 { color: var(--st-1); } .st-c2 { color: var(--st-2); } .st-c3 { color: var(--st-3); } .st-c4 { color: var(--st-4); }
+.st-g { white-space: nowrap; color: var(--ink-2); }
+
+/* a cell of Y is empty until its channel use has arrived */
+.st-y .st-cell { border-style: dashed; }
+.st-y .st-fill { opacity: 0; transition: opacity 0.35s; }
+.st-y .st-cell.is-full { border-style: solid; }
+.st-y .st-cell.is-full .st-fill { opacity: 1; }
+.st-term { display: inline-block; white-space: nowrap; margin: 0 0.14em; transition: opacity 0.25s; }
+.st-term.is-dim { opacity: 0.3; }
+.st-term.is-on { border-radius: 4px; padding: 0 0.18em; }
+.st-term.st-o1, .st-cell.st-o1 { box-shadow: inset 0 -2px 0 var(--st-1); }
+.st-term.st-o2, .st-cell.st-o2 { box-shadow: inset 0 -2px 0 var(--st-2); }
+.st-term.st-o3, .st-cell.st-o3 { box-shadow: inset 0 -2px 0 var(--st-3); }
+.st-term.st-o4, .st-cell.st-o4 { box-shadow: inset 0 -2px 0 var(--st-4); }
+.st-z { color: var(--ink-3); }
+
+/* the scene */
+.st-scene svg { overflow: visible; }
+.st .st-path { stroke: var(--rule-strong); stroke-width: 1.5; fill: none; transition: opacity 0.25s; }
+.st .st-path.is-live { stroke: var(--ink-3); stroke-width: 1.8; }
+.st .st-path.is-idle { opacity: 0.35; stroke-dasharray: 3 4; }
+.st .st-path.is-on { stroke-width: 2.6; }
+.st .st-l1 { stroke: var(--st-1); } .st .st-l2 { stroke: var(--st-2); } .st .st-l3 { stroke: var(--st-3); } .st .st-l4 { stroke: var(--st-4); }
+.st .st-ant { stroke: var(--ink); stroke-width: 1.6; fill: var(--sheet); stroke-linejoin: round; stroke-linecap: round; }
+.st text.st-al { font-size: 10.5px; fill: var(--ink-3); }
+.st text.st-gl { font-size: 12px; fill: var(--ink-2); font-family: var(--serif); paint-order: stroke; stroke: var(--band); stroke-width: 4px; stroke-linejoin: round; }
+.st .st-flash { fill: var(--signal); pointer-events: none; }
+.st .st-tok circle { stroke: var(--band); stroke-width: 1.5; }
+.st .st-f1 { fill: var(--st-1); } .st .st-f2 { fill: var(--st-2); } .st .st-f3 { fill: var(--st-3); } .st .st-f4 { fill: var(--st-4); }
+.st text.st-tn { font-size: 10.5px; font-weight: 700; fill: var(--on-accent); }
+
+.st-read { min-height: 3em; }
+.st-read b { color: var(--ink); }
+@media (prefers-reduced-motion: reduce) {
+  .st-cell, .st-term, .st-y .st-fill, .st .st-path { transition: none; }
+}
