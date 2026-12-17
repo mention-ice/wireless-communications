@@ -23,11 +23,11 @@
       "question": "How do several users share the antennas of a base station?"
     }
   },
-  "sessions_note": "6 lectures and 4 labs of 1 h 30, in teaching order. The page of a lecture goes online at the end of its session, the page of a lab at its start.",
+  "sessions_note": "6 lectures and 4 labs, in teaching order, in sessions of 1 h 30. Lectures 5 and 6 share the session of 11 January. The page of a lecture goes online at the end of its session, the page of a lab at its start.",
   "how": [
     {
       "title": "Lectures",
-      "text": "Six lectures of 1 h 30, taught with slides. The page of each lecture has a summary, a quiz and exercises with their solutions. The notes written from the slides are added to it when they are ready."
+      "text": "Six lectures, in sessions of 1 h 30, taught with slides. The page of each lecture has a summary, a quiz and exercises with their solutions. The notes written from the slides are added to it when they are ready."
     },
     {
       "title": "TP (labs)",
@@ -103,20 +103,9 @@
       "label": "Lecture 3",
       "part": "mimo",
       "title": "Space-time transmission: multiplexing and diversity",
-      "date": "Monday 7 December 2026, 10:00",
-      "online": true,
-      "content": "content/lecture-3.py",
-      "opens_at": "2026-12-07T11:30:00+01:00"
-    },
-    {
-      "id": "lecture-4",
-      "kind": "lecture",
-      "label": "Lecture 4",
-      "part": "mimo",
-      "title": "MIMO receivers",
       "date": "Friday 18 December 2026, 8:15",
       "online": true,
-      "content": "content/lecture-4.py",
+      "content": "content/lecture-3.py",
       "opens_at": "2026-12-18T09:45:00+01:00"
     },
     {
@@ -131,14 +120,14 @@
       "opens_at": "2026-12-18T10:00:00+01:00"
     },
     {
-      "id": "lecture-5",
+      "id": "lecture-4",
       "kind": "lecture",
-      "label": "Lecture 5",
-      "part": "multiuser",
-      "title": "Multi-user communication: uplink and downlink",
+      "label": "Lecture 4",
+      "part": "mimo",
+      "title": "MIMO receivers",
       "date": "Friday 8 January 2027, 8:15",
       "online": true,
-      "content": "content/lecture-5.py",
+      "content": "content/lecture-4.py",
       "opens_at": "2027-01-08T09:45:00+01:00"
     },
     {
@@ -151,6 +140,17 @@
       "online": true,
       "content": "content/tp-3.py",
       "opens_at": "2027-01-08T10:00:00+01:00"
+    },
+    {
+      "id": "lecture-5",
+      "kind": "lecture",
+      "label": "Lecture 5",
+      "part": "multiuser",
+      "title": "Multi-user communication: uplink and downlink",
+      "date": "Monday 11 January 2027, 8:15",
+      "online": true,
+      "content": "content/lecture-5.py",
+      "opens_at": "2027-01-11T09:45:00+01:00"
     },
     {
       "id": "lecture-6",
