@@ -8,7 +8,7 @@
   "email": "sheng.yang@centralesupelec.fr",
   "copyright": "© 2026 Sheng Yang. All rights reserved.",
   "visits_site": "wireless",
-  "notes_released": ["lecture-1", "lecture-2"],
+  "notes_released": ["lecture-1", "lecture-2", "lecture-3"],
   "parts": {
     "limits": {
       "name": "Capacity and fading",

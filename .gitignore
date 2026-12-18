@@ -16,3 +16,6 @@ src/figures/lecture-*
 !src/content/lecture-2-notes.html
 !src/files/lecture-2-notes.pdf
 !src/figures/lecture-2-*
+!src/content/lecture-3-notes.html
+!src/files/lecture-3-notes.pdf
+!src/figures/lecture-3-*
